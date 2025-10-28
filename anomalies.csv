@@ -1,0 +1,11 @@
+Date,Open,High,Low,Close,Volume,Volatility,Return,Return_Anomaly,Return_Quantile_Anomaly,Volatility_Anomaly,Volatility_Quantile_Anomaly,Volume_Anomaly,Volume_Quantile_Anomaly
+2023-01-02,1001.64,1004.9,998.99,1001.74,440686.0,5.910034,,False,True,False,False,False,False
+2023-02-09,994.34,999.32,984.05,999.47,903806.0,15.27002,0.0098205805,False,True,False,False,False,False
+2023-04-28,987.89,989.5,986.13,987.17,869460.0,3.369995,-0.008238137,False,True,False,False,False,False
+2024-01-19,996.68,996.96,996.22,9942.5,498237.0,0.74005127,8.948768,True,True,False,False,False,False
+2024-01-22,995.84,998.48,995.04,992.37,722288.0,3.4400024,-0.9001891,False,True,False,False,False,False
+2024-03-27,1004.7,1006.92,1004.67,10057.5,527530.0,2.25,9.030417,True,True,False,False,False,False
+2024-03-28,1006.39,1010.81,1004.21,100.635,541441.0,6.5999756,-0.98999405,False,True,False,False,False,False
+2024-03-29,1009.71,1010.58,1009.17,1005.91,969446.0,1.4100342,8.995627,False,True,False,False,False,False
+2024-12-17,1001.3,1005.31,1001.29,99.988,591121.0,4.0200195,-0.90011585,True,True,False,False,False,False
+2024-12-18,1005.17,1012.64,1002.17,1000.77,304720.0,10.470032,9.008902,True,True,False,False,False,False
